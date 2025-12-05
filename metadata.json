@@ -1,0 +1,9 @@
+{
+  "name": "Trupeer Clon",
+  "description": "An AI-powered content factory to automate and simplify the production of tutorial videos and step-by-step guides from screen recordings, without manual editing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
